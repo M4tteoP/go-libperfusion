@@ -1,0 +1,31 @@
+[package]
+name = "libperfusion-c"
+version = "0.1.0"
+edition = "2024"
+description = "C ABI for libperfusion, for loading from WebAssembly or cgo"
+license = "BSD-3-Clause"
+publish = false
+
+[workspace]
+
+[lib]
+# A shared library only. Go 1.27 rejects a static one built by rustc, for the
+# LLVM bitcode in the standard library's objects.
+crate-type = ["cdylib"]
+name = "perfusion"
+
+# libperfusion has no release or tag yet, so it is pinned to a commit.
+[dependencies.libperfusion]
+git = "https://github.com/alexsnaps/libperfusion"
+rev = "3fa32bd714ede394120153a0d04ac133fb2c3447"
+
+[features]
+# Has memchr find out at run time whether an x86-64 processor has AVX2, and
+# search with it. For the native build only: the WebAssembly one has no `std`.
+std = ["libperfusion/std"]
+
+[profile.release]
+opt-level = 3
+lto = true
+panic = "abort"
+codegen-units = 1

@@ -1,0 +1,180 @@
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1802240	558.0 ns/op
+BenchmarkSQLi/attack-samples-8	1572864	642.2 ns/op
+BenchmarkSQLi/base64-4KB-8	229376	4387.2 ns/op
+BenchmarkSQLi/benign-21B-8	6291456	159.0 ns/op
+BenchmarkSQLi/benign-samples-8	1687552	594.6 ns/op
+BenchmarkSQLi/json-4KB-8	2195456	457.7 ns/op
+BenchmarkSQLi/json-64KB-8	671744	1495.9 ns/op
+BenchmarkSQLi/prose-4KB-8	2490368	403.5 ns/op
+BenchmarkXSS/attack-29B-8	32768000	30.6 ns/op
+BenchmarkXSS/attack-samples-8	16515072	60.6 ns/op
+BenchmarkXSS/base64-4KB-8	313344	3192.0 ns/op
+BenchmarkXSS/benign-21B-8	8716288	114.9 ns/op
+BenchmarkXSS/benign-samples-8	4554752	220.1 ns/op
+BenchmarkXSS/json-4KB-8	157696	6345.1 ns/op
+BenchmarkXSS/json-64KB-8	9984	100296.8 ns/op
+BenchmarkXSS/prose-4KB-8	65536	15340.6 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1785856	562.7 ns/op
+BenchmarkSQLi/attack-samples-8	1572864	640.2 ns/op
+BenchmarkSQLi/base64-4KB-8	229376	4390.8 ns/op
+BenchmarkSQLi/benign-21B-8	6324224	159.0 ns/op
+BenchmarkSQLi/benign-samples-8	1687552	597.5 ns/op
+BenchmarkSQLi/json-4KB-8	2179072	460.0 ns/op
+BenchmarkSQLi/json-64KB-8	675840	1482.8 ns/op
+BenchmarkSQLi/prose-4KB-8	2473984	405.8 ns/op
+BenchmarkXSS/attack-29B-8	33030144	30.4 ns/op
+BenchmarkXSS/attack-samples-8	16646144	60.3 ns/op
+BenchmarkXSS/base64-4KB-8	311296	3212.4 ns/op
+BenchmarkXSS/benign-21B-8	8781824	114.2 ns/op
+BenchmarkXSS/benign-samples-8	4521984	222.4 ns/op
+BenchmarkXSS/json-4KB-8	157696	6357.3 ns/op
+BenchmarkXSS/json-64KB-8	9984	100335.6 ns/op
+BenchmarkXSS/prose-4KB-8	65536	15342.8 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1736704	577.5 ns/op
+BenchmarkSQLi/attack-samples-8	1507328	669.3 ns/op
+BenchmarkSQLi/base64-4KB-8	229376	4385.6 ns/op
+BenchmarkSQLi/benign-21B-8	5537792	180.8 ns/op
+BenchmarkSQLi/benign-samples-8	1597440	628.0 ns/op
+BenchmarkSQLi/json-4KB-8	2080768	481.1 ns/op
+BenchmarkSQLi/json-64KB-8	663552	1512.6 ns/op
+BenchmarkSQLi/prose-4KB-8	2392064	418.3 ns/op
+BenchmarkXSS/attack-29B-8	32768000	30.7 ns/op
+BenchmarkXSS/attack-samples-8	16646144	60.1 ns/op
+BenchmarkXSS/base64-4KB-8	307200	3264.2 ns/op
+BenchmarkXSS/benign-21B-8	8650752	115.8 ns/op
+BenchmarkXSS/benign-samples-8	4554752	220.0 ns/op
+BenchmarkXSS/json-4KB-8	158720	6323.8 ns/op
+BenchmarkXSS/json-64KB-8	9984	100293.3 ns/op
+BenchmarkXSS/prose-4KB-8	65024	15417.8 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1736704	580.0 ns/op
+BenchmarkSQLi/attack-samples-8	1540096	655.1 ns/op
+BenchmarkSQLi/base64-4KB-8	229376	4384.0 ns/op
+BenchmarkSQLi/benign-21B-8	5668864	177.0 ns/op
+BenchmarkSQLi/benign-samples-8	1687552	597.0 ns/op
+BenchmarkSQLi/json-4KB-8	2129920	472.4 ns/op
+BenchmarkSQLi/json-64KB-8	663552	1515.3 ns/op
+BenchmarkSQLi/prose-4KB-8	2359296	425.0 ns/op
+BenchmarkXSS/attack-29B-8	32768000	30.6 ns/op
+BenchmarkXSS/attack-samples-8	16646144	60.1 ns/op
+BenchmarkXSS/base64-4KB-8	313344	3205.9 ns/op
+BenchmarkXSS/benign-21B-8	8716288	115.2 ns/op
+BenchmarkXSS/benign-samples-8	4554752	220.7 ns/op
+BenchmarkXSS/json-4KB-8	157696	6350.0 ns/op
+BenchmarkXSS/json-64KB-8	9984	100380.7 ns/op
+BenchmarkXSS/prose-4KB-8	65024	15466.6 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1785856	563.9 ns/op
+BenchmarkSQLi/attack-samples-8	1572864	641.5 ns/op
+BenchmarkSQLi/base64-4KB-8	227328	4406.8 ns/op
+BenchmarkSQLi/benign-21B-8	6324224	158.3 ns/op
+BenchmarkSQLi/benign-samples-8	1687552	596.9 ns/op
+BenchmarkSQLi/json-4KB-8	2179072	459.6 ns/op
+BenchmarkSQLi/json-64KB-8	675840	1480.6 ns/op
+BenchmarkSQLi/prose-4KB-8	2490368	402.8 ns/op
+BenchmarkXSS/attack-29B-8	32768000	30.7 ns/op
+BenchmarkXSS/attack-samples-8	16646144	60.1 ns/op
+BenchmarkXSS/base64-4KB-8	307200	3255.2 ns/op
+BenchmarkXSS/benign-21B-8	8716288	114.8 ns/op
+BenchmarkXSS/benign-samples-8	4554752	219.8 ns/op
+BenchmarkXSS/json-4KB-8	158720	6329.6 ns/op
+BenchmarkXSS/json-64KB-8	9984	100245.7 ns/op
+BenchmarkXSS/prose-4KB-8	65024	15445.0 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1769472	566.0 ns/op
+BenchmarkSQLi/attack-samples-8	1572864	641.0 ns/op
+BenchmarkSQLi/base64-4KB-8	229376	4375.3 ns/op
+BenchmarkSQLi/benign-21B-8	6324224	158.6 ns/op
+BenchmarkSQLi/benign-samples-8	1671168	600.4 ns/op
+BenchmarkSQLi/json-4KB-8	2179072	459.3 ns/op
+BenchmarkSQLi/json-64KB-8	671744	1495.9 ns/op
+BenchmarkSQLi/prose-4KB-8	2490368	403.9 ns/op
+BenchmarkXSS/attack-29B-8	32505856	30.9 ns/op
+BenchmarkXSS/attack-samples-8	16646144	60.2 ns/op
+BenchmarkXSS/base64-4KB-8	313344	3193.9 ns/op
+BenchmarkXSS/benign-21B-8	8650752	116.3 ns/op
+BenchmarkXSS/benign-samples-8	4521984	221.6 ns/op
+BenchmarkXSS/json-4KB-8	158720	6333.3 ns/op
+BenchmarkXSS/json-64KB-8	9984	100253.0 ns/op
+BenchmarkXSS/prose-4KB-8	65024	15467.6 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1753088	571.4 ns/op
+BenchmarkSQLi/attack-samples-8	1556480	645.1 ns/op
+BenchmarkSQLi/base64-4KB-8	229376	4397.2 ns/op
+BenchmarkSQLi/benign-21B-8	6324224	158.8 ns/op
+BenchmarkSQLi/benign-samples-8	1687552	596.1 ns/op
+BenchmarkSQLi/json-4KB-8	2162688	463.4 ns/op
+BenchmarkSQLi/json-64KB-8	675840	1485.9 ns/op
+BenchmarkSQLi/prose-4KB-8	2490368	403.2 ns/op
+BenchmarkXSS/attack-29B-8	32768000	30.7 ns/op
+BenchmarkXSS/attack-samples-8	16777216	60.0 ns/op
+BenchmarkXSS/base64-4KB-8	313344	3196.1 ns/op
+BenchmarkXSS/benign-21B-8	8781824	114.3 ns/op
+BenchmarkXSS/benign-samples-8	4554752	220.4 ns/op
+BenchmarkXSS/json-4KB-8	158720	6338.0 ns/op
+BenchmarkXSS/json-64KB-8	9984	100328.1 ns/op
+BenchmarkXSS/prose-4KB-8	65536	15333.3 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1785856	563.7 ns/op
+BenchmarkSQLi/attack-samples-8	1572864	642.1 ns/op
+BenchmarkSQLi/base64-4KB-8	229376	4396.8 ns/op
+BenchmarkSQLi/benign-21B-8	6291456	159.3 ns/op
+BenchmarkSQLi/benign-samples-8	1687552	595.7 ns/op
+BenchmarkSQLi/json-4KB-8	2179072	459.7 ns/op
+BenchmarkSQLi/json-64KB-8	671744	1495.5 ns/op
+BenchmarkSQLi/prose-4KB-8	2490368	403.8 ns/op
+BenchmarkXSS/attack-29B-8	32768000	30.7 ns/op
+BenchmarkXSS/attack-samples-8	16646144	60.3 ns/op
+BenchmarkXSS/base64-4KB-8	313344	3192.0 ns/op
+BenchmarkXSS/benign-21B-8	8716288	114.8 ns/op
+BenchmarkXSS/benign-samples-8	4521984	221.1 ns/op
+BenchmarkXSS/json-4KB-8	158720	6334.3 ns/op
+BenchmarkXSS/json-64KB-8	9984	100298.8 ns/op
+BenchmarkXSS/prose-4KB-8	65536	15321.3 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1769472	566.3 ns/op
+BenchmarkSQLi/attack-samples-8	1572864	642.6 ns/op
+BenchmarkSQLi/base64-4KB-8	229376	4376.7 ns/op
+BenchmarkSQLi/benign-21B-8	6291456	159.1 ns/op
+BenchmarkSQLi/benign-samples-8	1687552	593.0 ns/op
+BenchmarkSQLi/json-4KB-8	2179072	461.7 ns/op
+BenchmarkSQLi/json-64KB-8	675840	1488.2 ns/op
+BenchmarkSQLi/prose-4KB-8	2490368	403.5 ns/op
+BenchmarkXSS/attack-29B-8	32768000	30.7 ns/op
+BenchmarkXSS/attack-samples-8	16646144	60.4 ns/op
+BenchmarkXSS/base64-4KB-8	313344	3199.0 ns/op
+BenchmarkXSS/benign-21B-8	8716288	115.3 ns/op
+BenchmarkXSS/benign-samples-8	4554752	219.7 ns/op
+BenchmarkXSS/json-4KB-8	158720	6325.0 ns/op
+BenchmarkXSS/json-64KB-8	9984	100267.0 ns/op
+BenchmarkXSS/prose-4KB-8	65024	15408.6 ns/op
+goos: linux
+goarch: x86_64
+BenchmarkSQLi/attack-59B-8	1785856	560.9 ns/op
+BenchmarkSQLi/attack-samples-8	1556480	642.9 ns/op
+BenchmarkSQLi/base64-4KB-8	227328	4422.3 ns/op
+BenchmarkSQLi/benign-21B-8	6324224	158.4 ns/op
+BenchmarkSQLi/benign-samples-8	1671168	601.2 ns/op
+BenchmarkSQLi/json-4KB-8	2179072	460.6 ns/op
+BenchmarkSQLi/json-64KB-8	667648	1502.3 ns/op
+BenchmarkSQLi/prose-4KB-8	2457600	408.3 ns/op
+BenchmarkXSS/attack-29B-8	32768000	30.6 ns/op
+BenchmarkXSS/attack-samples-8	16646144	60.5 ns/op
+BenchmarkXSS/base64-4KB-8	307200	3257.8 ns/op
+BenchmarkXSS/benign-21B-8	8716288	115.0 ns/op
+BenchmarkXSS/benign-samples-8	4521984	221.4 ns/op
+BenchmarkXSS/json-4KB-8	158720	6324.3 ns/op
+BenchmarkXSS/json-64KB-8	9984	100324.0 ns/op
+BenchmarkXSS/prose-4KB-8	65024	15498.3 ns/op
