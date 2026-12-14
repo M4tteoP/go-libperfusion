@@ -30,7 +30,8 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-This license covers the Go code of this repository, and the code of
+This license covers the Go code of this repository outside the wafbench
+directory, which has a license of its own, and the code of
 libperfusion (https://github.com/alexsnaps/libperfusion) and of libinjection
 (https://github.com/libinjection/libinjection) that internal/wasm is built
 from, which are under the same license with the first two notices above.
