@@ -247,6 +247,10 @@ mirroring libinjection's. Built for WebAssembly it has no imports, so the Go tra
 
 BSD 3-Clause, the same as libperfusion and libinjection: see [LICENSE](LICENSE).
 
+The `wafbench` module is adapted from [coraza-wasilibs][7] and its `coraza.conf-recommended`
+comes from [Coraza][6]. Both are under the Apache License 2.0, and so is the module: see
+[wafbench/LICENSE](wafbench/LICENSE).
+
 [1]: https://github.com/alexsnaps/libperfusion
 [2]: https://github.com/libinjection/libinjection
 [3]: https://github.com/corazawaf/libinjection-go

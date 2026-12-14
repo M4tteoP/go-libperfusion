@@ -1,3 +1,8 @@
+// Copyright 2023 Juan Pablo Tosso and the OWASP Coraza contributors
+// SPDX-License-Identifier: Apache-2.0
+
+// Adapted from waf/waf_test.go of github.com/corazawaf/coraza-wasilibs.
+
 package wafbench
 
 import (
