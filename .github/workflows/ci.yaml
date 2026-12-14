@@ -44,21 +44,18 @@ jobs:
         if: ${{ matrix.mode == 'cgo' }}
         run: go run ./build cgo-lib
 
-      # The Markdown linter is one 41 MB Go file, and compiling it takes several GB of
-      # memory. Compiled next to the other linters it starves a small runner, so it runs
-      # alone first and the checks then find it in the build cache.
-      - name: lint markdown
-        if: ${{ startsWith(matrix.os, 'ubuntu-') }}
-        run: |-
-          nproc
-          free -m
-          /usr/bin/time -v go run ./build lint-markdown
-
+      # go-rumdl, the Markdown linter, is one 41 MB Go file. The two-core, 8 GB Ubuntu
+      # runner is shut down while compiling it, even alone, so the Ubuntu jobs skip it
+      # and a macOS job runs it.
       - name: run checks
-        run: go run ./build ${{ startsWith(matrix.os, 'ubuntu-') && 'check' || 'test' }}
+        run: go run ./build ${{ startsWith(matrix.os, 'ubuntu-') && 'check -skip lint-markdown' || 'test' }}
         env:
           LIBPERFUSION_TEST_MODE: ${{ matrix.mode }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: lint markdown
+        if: ${{ matrix.os == 'macos-15' && matrix.mode == 'wasm2go' }}
+        run: go run ./build lint-markdown
 
   # Runs the tests with wasm2go inside a minimal golang docker image, to make sure
   # the default build needs no C toolchain.
