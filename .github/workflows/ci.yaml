@@ -49,7 +49,7 @@ jobs:
       # alone first and the checks then find it in the build cache.
       - name: lint markdown
         if: ${{ startsWith(matrix.os, 'ubuntu-') }}
-        run: |
+        run: |-
           nproc
           free -m
           /usr/bin/time -v go run ./build lint-markdown
