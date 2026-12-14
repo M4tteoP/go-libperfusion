@@ -31,6 +31,7 @@ func IsSQLi(input string) (bool, string) {
 
 	var fp [fingerprintSize]byte
 
+	//nolint:gocritic // underef is reported in what cgo generates for &fp[0], not in this code.
 	res := C.libperfusion_sqli(unsafe.Pointer(unsafe.StringData(input)), C.size_t(len(input)), unsafe.Pointer(&fp[0]))
 	runtime.KeepAlive(input)
 	if res == 0 {
