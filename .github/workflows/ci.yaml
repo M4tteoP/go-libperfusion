@@ -14,6 +14,7 @@ permissions:
 jobs:
   build:
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -42,6 +43,16 @@ jobs:
       - name: build libperfusion for cgo
         if: ${{ matrix.mode == 'cgo' }}
         run: go run ./build cgo-lib
+
+      # The Markdown linter is one 41 MB Go file, and compiling it takes several GB of
+      # memory. Compiled next to the other linters it starves a small runner, so it runs
+      # alone first and the checks then find it in the build cache.
+      - name: lint markdown
+        if: ${{ startsWith(matrix.os, 'ubuntu-') }}
+        run: |
+          nproc
+          free -m
+          /usr/bin/time -v go run ./build lint-markdown
 
       - name: run checks
         run: go run ./build ${{ startsWith(matrix.os, 'ubuntu-') && 'check' || 'test' }}
