@@ -1,0 +1,40 @@
+name: Benchmark
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "**/*.md"
+      - "**/*.txt"
+      - "**/*.yaml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bench:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: curioswitch/go-build/.github/actions/setup-go@432d6c326402347b1f6ec5875fbdda8d0cedc54d # v0.10.0
+
+      # For the cgo mode and the native Rust reference of bench-all.
+      - uses: actions-rust-lang/setup-rust-toolchain@ecabd13d1c56bd1345c230e542e9144811ad706f # v2.0.0
+        with:
+          toolchain: stable
+          build-warnings: warn
+          cache-workspaces: buildtools/libperfusion
+
+      # bench-all and wafbench-all also build the C libinjection, for
+      # go-libinjection's cgo mode, with the autotools the runner comes with.
+      - run: go run ./build bench-all
+
+      - run: go run ./build bench-table
+
+      - run: go run ./build wafbench-all
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: results
+          path: out/*bench*.txt
