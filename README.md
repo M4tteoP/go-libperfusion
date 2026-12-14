@@ -1,8 +1,8 @@
 # go-libperfusion
 
-go-libperfusion makes [libperfusion][1], a Rust port of [libinjection][2], callable from
-[Coraza][6] Go, and eventually [coraza-wasilibs][7]. It has the API of [libinjection-go][3] and
-[go-libinjection][4], so any of the three can replace another by changing an import.
+go-libperfusion makes [libperfusion][1], a Rust port of [libinjection][2], callable from Go, for
+use with [Coraza][6] and eventually [coraza-wasilibs][7]. It has the API of [libinjection-go][3]
+and [go-libinjection][4], so any of the three can replace another by changing an import.
 
 By default, libperfusion is compiled to WebAssembly and then translated to Go with [wasm2go][5].
 The result is plain Go: it needs no cgo, no WebAssembly runtime and no dependency. With a build
