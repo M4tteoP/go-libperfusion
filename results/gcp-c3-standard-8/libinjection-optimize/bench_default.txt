@@ -1,0 +1,220 @@
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  461762	      3064 ns/op
+BenchmarkSQLi/benign-samples-8         	  476647	      2521 ns/op
+BenchmarkSQLi/attack-59B-8             	  430778	      2842 ns/op
+BenchmarkSQLi/benign-21B-8             	 1302825	       923.5 ns/op
+BenchmarkSQLi/prose-4KB-8              	  675812	      1743 ns/op
+BenchmarkSQLi/json-4KB-8               	  647401	      1835 ns/op
+BenchmarkSQLi/base64-4KB-8             	   64400	     18974 ns/op
+BenchmarkSQLi/json-64KB-8              	  440349	      2685 ns/op
+BenchmarkXSS/attack-samples-8          	 3066624	       390.8 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1110 ns/op
+BenchmarkXSS/attack-29B-8              	 6628968	       174.9 ns/op
+BenchmarkXSS/benign-21B-8              	 1846838	       650.8 ns/op
+BenchmarkXSS/prose-4KB-8               	   12170	     98629 ns/op
+BenchmarkXSS/json-4KB-8                	   22825	     52574 ns/op
+BenchmarkXSS/base64-4KB-8              	   41727	     28390 ns/op
+BenchmarkXSS/json-64KB-8               	    1450	    824757 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.396s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  463234	      3129 ns/op
+BenchmarkSQLi/benign-samples-8         	  468939	      2524 ns/op
+BenchmarkSQLi/attack-59B-8             	  399114	      2851 ns/op
+BenchmarkSQLi/benign-21B-8             	 1281378	       936.1 ns/op
+BenchmarkSQLi/prose-4KB-8              	  690948	      1730 ns/op
+BenchmarkSQLi/json-4KB-8               	  640713	      1833 ns/op
+BenchmarkSQLi/base64-4KB-8             	   63780	     18766 ns/op
+BenchmarkSQLi/json-64KB-8              	  428503	      2677 ns/op
+BenchmarkXSS/attack-samples-8          	 3087708	       391.1 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1116 ns/op
+BenchmarkXSS/attack-29B-8              	 6877492	       174.4 ns/op
+BenchmarkXSS/benign-21B-8              	 1850209	       648.0 ns/op
+BenchmarkXSS/prose-4KB-8               	   10000	    109194 ns/op
+BenchmarkXSS/json-4KB-8                	   22834	     52585 ns/op
+BenchmarkXSS/base64-4KB-8              	   42423	     28286 ns/op
+BenchmarkXSS/json-64KB-8               	    1456	    826330 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.234s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  471915	      3089 ns/op
+BenchmarkSQLi/benign-samples-8         	  486063	      2528 ns/op
+BenchmarkSQLi/attack-59B-8             	  378342	      2887 ns/op
+BenchmarkSQLi/benign-21B-8             	 1295869	       924.3 ns/op
+BenchmarkSQLi/prose-4KB-8              	  612963	      1741 ns/op
+BenchmarkSQLi/json-4KB-8               	  659776	      1836 ns/op
+BenchmarkSQLi/base64-4KB-8             	   63919	     18729 ns/op
+BenchmarkSQLi/json-64KB-8              	  424440	      2687 ns/op
+BenchmarkXSS/attack-samples-8          	 3035137	       395.9 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1119 ns/op
+BenchmarkXSS/attack-29B-8              	 6686595	       175.4 ns/op
+BenchmarkXSS/benign-21B-8              	 1837552	       650.9 ns/op
+BenchmarkXSS/prose-4KB-8               	   12129	     98964 ns/op
+BenchmarkXSS/json-4KB-8                	   22765	     52652 ns/op
+BenchmarkXSS/base64-4KB-8              	   42414	     29018 ns/op
+BenchmarkXSS/json-64KB-8               	    1460	    823027 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.248s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  483445	      3107 ns/op
+BenchmarkSQLi/benign-samples-8         	  467908	      2549 ns/op
+BenchmarkSQLi/attack-59B-8             	  418827	      2857 ns/op
+BenchmarkSQLi/benign-21B-8             	 1297700	       927.4 ns/op
+BenchmarkSQLi/prose-4KB-8              	  685948	      1744 ns/op
+BenchmarkSQLi/json-4KB-8               	  660091	      1831 ns/op
+BenchmarkSQLi/base64-4KB-8             	   61814	     18908 ns/op
+BenchmarkSQLi/json-64KB-8              	  443145	      2682 ns/op
+BenchmarkXSS/attack-samples-8          	 3009567	       394.6 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1113 ns/op
+BenchmarkXSS/attack-29B-8              	 6836030	       174.8 ns/op
+BenchmarkXSS/benign-21B-8              	 1846633	       649.8 ns/op
+BenchmarkXSS/prose-4KB-8               	   10000	    122187 ns/op
+BenchmarkXSS/json-4KB-8                	   20394	     55943 ns/op
+BenchmarkXSS/base64-4KB-8              	   42469	     28277 ns/op
+BenchmarkXSS/json-64KB-8               	    1450	    819963 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.439s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  464457	      3084 ns/op
+BenchmarkSQLi/benign-samples-8         	  463701	      2524 ns/op
+BenchmarkSQLi/attack-59B-8             	  421947	      2821 ns/op
+BenchmarkSQLi/benign-21B-8             	 1290662	       930.3 ns/op
+BenchmarkSQLi/prose-4KB-8              	  695493	      1737 ns/op
+BenchmarkSQLi/json-4KB-8               	  657362	      1842 ns/op
+BenchmarkSQLi/base64-4KB-8             	   63493	     18768 ns/op
+BenchmarkSQLi/json-64KB-8              	  400587	      2674 ns/op
+BenchmarkXSS/attack-samples-8          	 3080383	       390.4 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1113 ns/op
+BenchmarkXSS/attack-29B-8              	 6879777	       174.5 ns/op
+BenchmarkXSS/benign-21B-8              	 1850804	       648.5 ns/op
+BenchmarkXSS/prose-4KB-8               	   10000	    123182 ns/op
+BenchmarkXSS/json-4KB-8                	   22815	     54009 ns/op
+BenchmarkXSS/base64-4KB-8              	   42322	     28337 ns/op
+BenchmarkXSS/json-64KB-8               	    1449	    820322 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.377s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  477792	      3086 ns/op
+BenchmarkSQLi/benign-samples-8         	  468076	      2535 ns/op
+BenchmarkSQLi/attack-59B-8             	  424795	      2829 ns/op
+BenchmarkSQLi/benign-21B-8             	 1297395	       926.2 ns/op
+BenchmarkSQLi/prose-4KB-8              	  673789	      1734 ns/op
+BenchmarkSQLi/json-4KB-8               	  657160	      1846 ns/op
+BenchmarkSQLi/base64-4KB-8             	   64075	     18744 ns/op
+BenchmarkSQLi/json-64KB-8              	  433465	      2683 ns/op
+BenchmarkXSS/attack-samples-8          	 3077697	       397.7 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1136 ns/op
+BenchmarkXSS/attack-29B-8              	 6536343	       177.6 ns/op
+BenchmarkXSS/benign-21B-8              	 1855489	       646.8 ns/op
+BenchmarkXSS/prose-4KB-8               	   12180	     98478 ns/op
+BenchmarkXSS/json-4KB-8                	   22846	     52581 ns/op
+BenchmarkXSS/base64-4KB-8              	   42403	     29841 ns/op
+BenchmarkXSS/json-64KB-8               	    1448	    823077 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.522s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  453649	      3089 ns/op
+BenchmarkSQLi/benign-samples-8         	  467517	      2520 ns/op
+BenchmarkSQLi/attack-59B-8             	  419908	      2833 ns/op
+BenchmarkSQLi/benign-21B-8             	 1290590	       930.8 ns/op
+BenchmarkSQLi/prose-4KB-8              	  676497	      1735 ns/op
+BenchmarkSQLi/json-4KB-8               	  659234	      1830 ns/op
+BenchmarkSQLi/base64-4KB-8             	   63730	     18833 ns/op
+BenchmarkSQLi/json-64KB-8              	  436618	      2710 ns/op
+BenchmarkXSS/attack-samples-8          	 3077317	       391.0 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1111 ns/op
+BenchmarkXSS/attack-29B-8              	 6849483	       175.1 ns/op
+BenchmarkXSS/benign-21B-8              	 1851532	       647.6 ns/op
+BenchmarkXSS/prose-4KB-8               	   10000	    123838 ns/op
+BenchmarkXSS/json-4KB-8                	   22837	     52583 ns/op
+BenchmarkXSS/base64-4KB-8              	   41022	     29106 ns/op
+BenchmarkXSS/json-64KB-8               	    1483	    804968 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.406s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  427822	      3210 ns/op
+BenchmarkSQLi/benign-samples-8         	  473454	      2531 ns/op
+BenchmarkSQLi/attack-59B-8             	  416445	      2836 ns/op
+BenchmarkSQLi/benign-21B-8             	 1292599	       929.1 ns/op
+BenchmarkSQLi/prose-4KB-8              	  682863	      1738 ns/op
+BenchmarkSQLi/json-4KB-8               	  642987	      1824 ns/op
+BenchmarkSQLi/base64-4KB-8             	   60319	     18959 ns/op
+BenchmarkSQLi/json-64KB-8              	  421242	      2674 ns/op
+BenchmarkXSS/attack-samples-8          	 3071486	       390.5 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1112 ns/op
+BenchmarkXSS/attack-29B-8              	 6717794	       175.3 ns/op
+BenchmarkXSS/benign-21B-8              	 1835410	       652.0 ns/op
+BenchmarkXSS/prose-4KB-8               	   12154	     98689 ns/op
+BenchmarkXSS/json-4KB-8                	   19048	     61356 ns/op
+BenchmarkXSS/base64-4KB-8              	   42398	     28305 ns/op
+BenchmarkXSS/json-64KB-8               	    1456	    826929 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.174s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  458433	      3081 ns/op
+BenchmarkSQLi/benign-samples-8         	  472574	      2539 ns/op
+BenchmarkSQLi/attack-59B-8             	  416401	      2859 ns/op
+BenchmarkSQLi/benign-21B-8             	 1290420	       927.6 ns/op
+BenchmarkSQLi/prose-4KB-8              	  696780	      1738 ns/op
+BenchmarkSQLi/json-4KB-8               	  655308	      1839 ns/op
+BenchmarkSQLi/base64-4KB-8             	   63404	     18781 ns/op
+BenchmarkSQLi/json-64KB-8              	  431079	      2680 ns/op
+BenchmarkXSS/attack-samples-8          	 2852781	       422.0 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1129 ns/op
+BenchmarkXSS/attack-29B-8              	 6891988	       174.1 ns/op
+BenchmarkXSS/benign-21B-8              	 1850709	       648.0 ns/op
+BenchmarkXSS/prose-4KB-8               	   10000	    101811 ns/op
+BenchmarkXSS/json-4KB-8                	   22988	     52170 ns/op
+BenchmarkXSS/base64-4KB-8              	   42434	     28300 ns/op
+BenchmarkXSS/json-64KB-8               	    1417	    833621 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.226s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/bench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkSQLi/attack-samples-8         	  463861	      3090 ns/op
+BenchmarkSQLi/benign-samples-8         	  471907	      2527 ns/op
+BenchmarkSQLi/attack-59B-8             	  404451	      2848 ns/op
+BenchmarkSQLi/benign-21B-8             	 1272308	       942.4 ns/op
+BenchmarkSQLi/prose-4KB-8              	  679698	      1734 ns/op
+BenchmarkSQLi/json-4KB-8               	  646896	      1840 ns/op
+BenchmarkSQLi/base64-4KB-8             	   63373	     18777 ns/op
+BenchmarkSQLi/json-64KB-8              	  439162	      2690 ns/op
+BenchmarkXSS/attack-samples-8          	 3068877	       391.3 ns/op
+BenchmarkXSS/benign-samples-8          	 1000000	      1118 ns/op
+BenchmarkXSS/attack-29B-8              	 6684886	       175.4 ns/op
+BenchmarkXSS/benign-21B-8              	 1848806	       650.7 ns/op
+BenchmarkXSS/prose-4KB-8               	   12158	     98634 ns/op
+BenchmarkXSS/json-4KB-8                	   22838	     52539 ns/op
+BenchmarkXSS/base64-4KB-8              	   38245	     29265 ns/op
+BenchmarkXSS/json-64KB-8               	    1456	    821228 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/bench	19.263s

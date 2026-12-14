@@ -1,0 +1,63 @@
+name: CI
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "*"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        mode:
+          - cgo
+          - wasm2go
+        os:
+          - macos-15
+          - ubuntu-24.04
+          - windows-2025
+        exclude:
+          # cgo on Windows is not set up, as in the wasilibs repositories.
+          - os: windows-2025
+            mode: cgo
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: curioswitch/go-build/.github/actions/setup-go@432d6c326402347b1f6ec5875fbdda8d0cedc54d # v0.10.0
+
+      - uses: actions-rust-lang/setup-rust-toolchain@ecabd13d1c56bd1345c230e542e9144811ad706f # v2.0.0
+        if: ${{ matrix.mode == 'cgo' }}
+        with:
+          toolchain: stable
+          build-warnings: warn
+          cache-workspaces: buildtools/libperfusion
+
+      - name: build libperfusion for cgo
+        if: ${{ matrix.mode == 'cgo' }}
+        run: go run ./build cgo-lib
+
+      - name: run checks
+        run: go run ./build ${{ startsWith(matrix.os, 'ubuntu-') && 'check' || 'test' }}
+        env:
+          LIBPERFUSION_TEST_MODE: ${{ matrix.mode }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # Runs the tests with wasm2go inside a minimal golang docker image, to make sure
+  # the default build needs no C toolchain.
+  docker-build:
+    runs-on: ubuntu-24.04
+    container:
+      image: golang:alpine
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - run: if command -v gcc &> /dev/null; then echo "GCC found but not expected"; exit 2; fi
+
+      - run: go run ./build test-go

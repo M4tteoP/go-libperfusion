@@ -1,0 +1,110 @@
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14530789310 ns/op
+BenchmarkWAF/POST/1-8      	     922	   1265937 ns/op
+BenchmarkWAF/POST/1000-8   	      84	  13762639 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 131755297 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1312456640 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.327s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14523351028 ns/op
+BenchmarkWAF/POST/1-8      	     910	   1286001 ns/op
+BenchmarkWAF/POST/1000-8   	      79	  14055601 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 133337613 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1357099594 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.334s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14446599994 ns/op
+BenchmarkWAF/POST/1-8      	     932	   1272959 ns/op
+BenchmarkWAF/POST/1000-8   	      82	  13759072 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 131858850 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1316284563 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.244s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14392201074 ns/op
+BenchmarkWAF/POST/1-8      	     933	   1263254 ns/op
+BenchmarkWAF/POST/1000-8   	      82	  13671842 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 131774758 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1314685357 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.172s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14349530171 ns/op
+BenchmarkWAF/POST/1-8      	     912	   1267526 ns/op
+BenchmarkWAF/POST/1000-8   	      86	  13563298 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 132314636 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1326081569 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.164s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14327577624 ns/op
+BenchmarkWAF/POST/1-8      	     942	   1263531 ns/op
+BenchmarkWAF/POST/1000-8   	      81	  13583143 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 131711640 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1323500839 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.105s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14382238890 ns/op
+BenchmarkWAF/POST/1-8      	     945	   1265111 ns/op
+BenchmarkWAF/POST/1000-8   	      82	  13558236 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 132109997 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1339114627 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.194s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14427783216 ns/op
+BenchmarkWAF/POST/1-8      	     925	   1280915 ns/op
+BenchmarkWAF/POST/1000-8   	      84	  13653615 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 132579929 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1291398148 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.219s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14298306345 ns/op
+BenchmarkWAF/POST/1-8      	     946	   1253080 ns/op
+BenchmarkWAF/POST/1000-8   	      82	  13564778 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 131405539 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1315731206 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.072s
+goos: linux
+goarch: amd64
+pkg: github.com/M4tteoP/go-libperfusion/wafbench
+cpu: Intel(R) Xeon(R) Platinum 8481C CPU @ 2.70GHz
+BenchmarkWAF/FTW-8         	       1	14332972309 ns/op
+BenchmarkWAF/POST/1-8      	     926	   1265770 ns/op
+BenchmarkWAF/POST/1000-8   	      82	  13698553 ns/op
+BenchmarkWAF/POST/10000-8  	       8	 131701830 ns/op
+BenchmarkWAF/POST/100000-8 	       1	1318548215 ns/op
+PASS
+ok  	github.com/M4tteoP/go-libperfusion/wafbench	19.110s

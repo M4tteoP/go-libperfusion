@@ -1,0 +1,2 @@
+CC = gcc
+CFLAGS = -g -O2 -fpic -Wno-unused-macros -Wno-padded -Wno-covered-switch-default -Wno-disabled-macro-expansion -Wno-unused-local-typedefs -O3
